@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Runtime files
+/tmp/
+*.png
+freeze_detected.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp

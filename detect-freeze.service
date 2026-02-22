@@ -1,0 +1,14 @@
+[Unit]
+Description=Tablet Freeze Detector
+After=network.target
+
+[Service]
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/YOUR_USER/detect-freeze/venv/bin/python /home/YOUR_USER/detect-freeze/detect_freeze.py --interval 10 --device YOUR_DEVICE_IP:5555
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
